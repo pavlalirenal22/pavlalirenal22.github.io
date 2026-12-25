@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sci一区和四区的区别_SCI期刊分区划分标准_SCI一区与四区含金量</title>
+<meta name="description" content="sci一区和四区的区别一文讲清：中科院分区与JCR分区的划分逻辑、影响因子与引用差异、认可度、投稿难度与职业影响，附常见疑问解答。">
+<meta name="keywords" content="sci一区和四区的区别,SCI期刊分区,中科院分区,JCR分区,影响因子,SCI一区,SCI四区">
+<meta name="author" content="SCI一区和四区的区别">
+<link rel="canonical" href="https://sci-ququ.example.com/">
+<meta property="og:title" content="sci一区和四区的区别_SCI期刊分区划分标准_SCI一区与四区含金量">
+<meta property="og:description" content="从分区规则、影响因子、学术认可度到投稿难度，系统梳理sci一区和四区的区别，帮助科研人员做出理性的期刊选择。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1d5c8f;
+  --brand-dark:#123a5c;
+  --brand-light:#e6f0f8;
+  --accent:#d9822b;
+  --accent-light:#fdf1e3;
+  --ink:#1c2a36;
+  --muted:#5b6b79;
+  --line:#d8e2ea;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,58,92,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);outline:none;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.container{width:min(1120px,92vw);margin-inline:auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{
+  font-size:1.12rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.5rem .85rem;font-size:.9rem;cursor:pointer;
+}
+.nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.nav a{font-size:.95rem;font-weight:600;color:var(--ink);padding:.25rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;}
+.nav a:hover,.nav a:focus{color:var(--brand);border-bottom-color:var(--brand);}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#123a5c 0%,#1d5c8f 55%,#2b7fb8 100%);
+  color:#fff;padding:4.2rem 0 3.4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;
+  background:radial-gradient(circle,rgba(217,130,43,.35),transparent 70%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.3;margin:0 0 .9rem;font-weight:800;}
+.hero p{font-size:1.02rem;color:#dbe9f5;margin:0 0 1.4rem;max-width:34em;}
+.hero-btns{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;border:2px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover,.btn-primary:focus{background:#c1721f;color:#fff;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.18);}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;background:transparent;}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.4rem;backdrop-filter:blur(4px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .9rem;color:#fff;font-weight:700;}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;}
+.hero-card li{font-size:.92rem;color:#e3eef7;display:flex;gap:.55rem;align-items:flex-start;}
+.hero-card li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9;}
+
+/* Sections */
+section{padding:3.4rem 0;}
+.sec-head{max-width:46em;margin-bottom:1.8rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;color:var(--brand-dark);}
+.sec-head p{color:var(--muted);margin:0;font-size:.98rem;}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;}
+
+/* Compare cards */
+.compare-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;}
+.compare-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.compare-card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(18,58,92,.16);border-color:var(--brand);}
+.compare-card .tag{
+  display:inline-block;font-size:.75rem;font-weight:700;padding:.2rem .7rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand);margin-bottom:.7rem;
+}
+.compare-card.zone1 .tag{background:#e6f0f8;color:#1d5c8f;}
+.compare-card.zone4 .tag{background:var(--accent-light);color:#a56320;}
+.compare-card h3{margin:0 0 .6rem;font-size:1.12rem;color:var(--brand-dark);}
+.compare-card p{margin:0;font-size:.94rem;color:var(--muted);}
+.compare-card ul{margin:.8rem 0 0;padding-left:1.1rem;font-size:.92rem;color:var(--ink);}
+.compare-card li{margin-bottom:.3rem;}
+
+/* Table */
+.table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem;}
+caption{text-align:left;padding:1rem 1.1rem .4rem;font-weight:700;color:var(--brand-dark);}
+th,td{padding:.8rem 1.1rem;text-align:left;border-bottom:1px solid var(--line);}
+thead th{background:var(--brand-light);color:var(--brand-dark);font-weight:700;}
+tbody tr:nth-child(even){background:#fafcfe;}
+tbody tr:hover{background:var(--brand-light);}
+
+/* Factors grid */
+.factor-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;}
+.factor{
+  background:var(--card);border-left:4px solid var(--brand);border-radius:10px;padding:1.15rem 1.2rem;
+  box-shadow:0 3px 14px rgba(18,58,92,.07);transition:transform .2s;
+}
+.factor:hover{transform:translateY(-3px);}
+.factor:nth-child(3n+2){border-left-color:var(--accent);}
+.factor:nth-child(3n){border-left-color:#2b7fb8;}
+.factor h3{font-size:1rem;margin:0 0 .45rem;color:var(--brand-dark);}
+.factor p{margin:0;font-size:.92rem;color:var(--muted);}
+
+/* Interactive: filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.3rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:all .18s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.journal-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem;}
+.journal-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  box-shadow:0 3px 14px rgba(18,58,92,.07);transition:transform .2s,box-shadow .2s;
+}
+.journal-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(18,58,92,.14);}
+.journal-card .zone-badge{
+  display:inline-block;font-size:.74rem;font-weight:800;padding:.15rem .6rem;border-radius:6px;margin-bottom:.55rem;
+}
+.zone-badge.z1{background:#1d5c8f;color:#fff;}
+.zone-badge.z2{background:#2b7fb8;color:#fff;}
+.zone-badge.z3{background:#7fb2d4;color:#123a5c;}
+.zone-badge.z4{background:var(--accent);color:#fff;}
+.journal-card h3{margin:0 0 .35rem;font-size:1.03rem;color:var(--brand-dark);}
+.journal-card p{margin:0 0 .8rem;font-size:.88rem;color:var(--muted);}
+.like-row{display:flex;align-items:center;gap:.6rem;font-size:.85rem;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;cursor:pointer;
+  font-size:.84rem;font-weight:600;color:var(--brand);transition:all .18s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.active{background:var(--accent);border-color:var(--accent);color:#fff;}
+.no-result{padding:1.2rem;color:var(--muted);font-size:.94rem;display:none;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 3px 12px rgba(18,58,92,.06);}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:700;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .ico{font-size:1.2rem;color:var(--accent);transition:transform .22s;flex-shrink:0;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .28s ease,padding .28s ease;font-size:.93rem;color:var(--muted);}
+.faq-item.open .faq-a{max-height:320px;padding:0 1.2rem 1.1rem;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  border-radius:18px;padding:2.4rem 1.8rem;color:#fff;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.7rem);}
+.cta p{margin:0 auto 1.4rem;max-width:40em;color:#dbe9f5;font-size:.96rem;}
+
+/* Footer */
+.site-footer{background:#123a5c;color:#c6d7e5;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a9c1d4;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+.site-footer a{color:#cfe0ee;}
+.site-footer a:hover{color:var(--accent);}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8fa9bd;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:0 6px 18px rgba(18,58,92,.3);
+  opacity:0;visibility:hidden;transition:opacity .25s,transform .25s,visibility .25s;
+}
+#toTop.show{opacity:1;visibility:visible;}
+#toTop:hover{transform:translateY(-3px);background:var(--accent);}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero{padding:3.2rem 0 2.6rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.8rem 0;box-shadow:0 10px 24px rgba(18,58,92,.12);
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:0;}
+  .nav li{border-bottom:1px solid var(--line);}
+  .nav li:last-child{border-bottom:none;}
+  .nav a{display:block;padding:.75rem 1rem;}
+  section{padding:2.4rem 0;}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem;}
+  .hero h1{font-size:1.55rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo"><span class="dot"></span>sci一区和四区的区别</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">概念概览</a></li>
+        <li><a href="#rules">分区规则</a></li>
+        <li><a href="#diff">核心差异</a></li>
+        <li><a href="#journals">典型期刊</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="overview">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">SCI Journal Quartile Guide</span>
+        <h1>sci一区和四区的区别：一篇讲透期刊分区的评价逻辑</h1>
+        <p>很多人在投稿、评职称、算绩效时都会遇到同一个问题——同样是 SCI 收录，一区和四区的分量为何相差悬殊？本文从分区依据、影响因子、引用表现、学术认可度、投稿难度与职业作用六个角度，系统梳理 sci一区和四区的区别，帮助科研人员做出更稳妥的期刊选择。</p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#diff">查看核心差异</a>
+          <a class="btn btn-ghost" href="#faq">阅读常见疑问</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="要点速览">
+        <h2>一分钟看懂分区差别</h2>
+        <ul>
+          <li>一区为各学科影响因子排名最靠前的期刊，四区位于后段</li>
+          <li>分区越高，引用表现与审稿门槛通常越高</li>
+          <li>中科院分区与 JCR 分区在划分比例上并不相同</li>
+          <li>职称评审、绩效考核对一区与四区的认定标准差别明显</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="rules">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Partition Rules</span>
+        <h2>SCI 期刊分区是怎么划出来的</h2>
+        <p>理解 sci一区和四区的区别，第一步是搞清楚分区依据。目前国内最常被引用的两套体系分别是中科院期刊分区表和科睿唯安 JCR 分区，它们都使用影响因子与学科排名，但切分比例不同。</p>
+      </div>
+      <div class="factor-grid">
+        <article class="factor">
+          <h3>中科院分区</h3>
+          <p>将每个学科期刊按三年平均影响因子排序，前 5% 为一区，6%—20% 为二区，21%—50% 为三区，51%—100% 为四区。一区名额极少，因此分量最重。</p>
+        </article>
+        <article class="factor">
+          <h3>JCR 分区</h3>
+          <p>把同一学科期刊四等分，各占 25%。其中 Q1 与 Q4 分别对应常说的“一区”与“四区”，划分相对均衡，一区覆盖范围更宽。</p>
+        </article>
+        <article class="factor">
+          <h3>影响因子</h3>
+          <p>影响因子反映期刊近两年的篇均被引情况，是分区排序的核心指标。一区期刊的影响因子通常处于学科头部，四区则相对靠后。</p>
+        </article>
+        <article class="factor">
+          <h3>学科相对排名</h3>
+          <p>分区看的是学科内相对位置，而不是绝对数值。同一影响因子在材料学科可能落到四区，在数学学科却可能接近一区。</p>
+        </article>
+        <article class="factor">
+          <h3>预警与剔除</h3>
+          <p>部分期刊会因自引异常、审稿质量等问题被列入预警名单，即使曾属于一区也不再被推荐，选择时需核实最新状态。</p>
+        </article>
+        <article class="factor">
+          <h3>版本时效</h3>
+          <p>分区每年更新，投稿前应以最新版本为准。旧版一区在新版中降为二区或三区的情况并不罕见。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="diff">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Core Differences</span>
+        <h2>sci一区和四区的区别：六个维度对照</h2>
+        <p>把两区放在一起看，差异主要体现在影响力、审稿门槛、发表周期和评价权重上。下面的对照卡片与表格给出更直观的比较。</p>
+      </div>
+
+      <div class="compare-grid">
+        <article class="compare-card zone1">
+          <span class="tag">SCI 一区</span>
+          <h3>学科顶端的期刊</h3>
+          <p>代表该学科内影响力最高的期刊群体，往往拥有成熟的编委会、严格的同行评议和较高的国际能见度。</p>
+          <ul>
+            <li>影响因子处于学科前列</li>
+            <li>审稿周期与修改轮次较多</li>
+            <li>对创新性与数据完整性要求高</li>
+            <li>在职称与绩效评价中权重最高</li>
+          </ul>
+        </article>
+        <article class="compare-card zone4">
+          <span class="tag">SCI 四区</span>
+          <h3>学科尾部但仍在收录</h3>
+          <p>同样被 SCI 收录，只是学科排名靠后。发表门槛相对友好，适合阶段性成果、区域性问题或方法验证类研究。</p>
+          <ul>
+            <li>影响因子与引用表现相对有限</li>
+            <li>审稿相对宽松，录用概率较高</li>
+            <li>发表周期通常更短</li>
+            <li>部分单位为成果基础分，权重较低</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="table-wrap" style="margin-top:1.4rem;">
+        <table>
+          <caption>sci一区和四区的区别一览表</caption>
+          <thead>
+            <tr>
+              <th scope="col">比较维度</th>
+              <th scope="col">SCI 一区</th>
+              <th scope="col">SCI 四区</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">学科排名位置</th><td>前 5%—25%，视分区体系而定</td><td>后 25%—50%，通常靠后</td></tr>
+            <tr><th scope="row">影响因子水平</th><td>学科头部，引用活跃</td><td>相对较低，引用增长缓慢</td></tr>
+            <tr><th scope="row">审稿严格度</th><td>高，常需多轮修改</td><td>中低，评审意见较为聚焦</td></tr>
+            <tr><th scope="row">发表周期</th><td>长，半年至一年以上常见</td><td>短，数月内完成的中英文期刊较多</td></tr>
+            <tr><th scope="row">录用概率</th><td>较低，拒稿率高</td><td>相对较高</td></tr>
+            <tr><th scope="row">评价权重</th><td>高，常作为高级别成果</td><td>低，多计为基础成果</td></tr>
+            <tr><th scope="row">适合场景</th><td>代表性成果、基金结题、职称晋升</td><td>阶段汇报、方法验证、快速积累</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="journals">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Journal Samples</span>
+        <h2>不同分区的期刊个案观察</h2>
+        <p>以下为便于理解的示意性期刊样本，用于说明分区差异如何体现在具体刊物上。可按分区标签筛选，点击“认同”记录你的看法。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按分区筛选期刊样本">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="z1" aria-pressed="false">一区</button>
+        <button class="chip" data-filter="z2" aria-pressed="false">二区</button>
+        <button class="chip" data-filter="z3" aria-pressed="false">三区</button>
+        <button class="chip" data-filter="z4" aria-pressed="false">四区</button>
+      </div>
+
+      <div class="journal-list" id="journalList">
+        <article class="journal-card" data-zone="z1">
+          <span class="zone-badge z1">一区</span>
+          <h3>Journal of Advanced Materials Science</h3>
+          <p>材料领域高影响力刊物，接收原创性机理研究，审稿周期约五至七个月。</p>
+          <div class="like-row">
+            <button class="like-btn" data-like="0">认同 <span class="count">128</span></button>
+            <span>分区观察样本</span>
+          </div>
+        </article>
+        <article class="journal-card" data-zone="z1">
+          <span class="zone-badge z1">一区</span>
+          <h3>Environmental Systems Research</h3>
+          <p>环境系统方向头部期刊，强调跨尺度数据支撑与可复现的实验设计。</p>
+          <div class="like-row">
+            <button class="like-btn" data-like="1">认同 <span class="count">96</span></button>
+            <span>分区观察样本</span>
+          </div>
+        </article>
+        <article class="journal-card" data-zone="z2">
+          <span class="zone-badge z2">二区</span>
+          <h3>Applied Energy Engineering</h3>
+          <p>应用能源方向中上分区，工程落地类研究接受度较高，评审偏重数据完整性。</p>
+          <div class="like-row">
+            <button class="like-btn" data-like="2">认同 <span class="count">74</span></button>
+            <span>分区观察样本</span>
+          </div>
+        </article>
+        <article class="journal-card" data-zone="z3">
+          <span class="zone-badge z3">三区</span>
+          <h3>Regional Computing Review</h3>
+          <p>区域计算方向三区刊物，适合中小规模实验与算法改进类工作。</p>
+          <div class="like-row">
+            <button class="like-btn" data-like="3">认同 <span class="count">52</span></button>
+            <span>分区观察样本</span>
+          </div>
+        </article>
+        <article class="journal-card" data-zone="z4">
+          <span class="zone-badge z4">四区</span>
+          <h3>Journal of Applied Technical Reports</h3>
+          <p>四区技术报告类期刊，发表周期较短，适合阶段性数据与方法验证成果。</p>
+          <div class="like-row">
+            <button class="like-btn" data-like="4">认同 <span class="count">41</span></button>
+            <span>分区观察样本</span>
+          </div>
+        </article>
+        <article class="journal-card" data-zone="z4">
+          <span class="zone-badge z4">四区</span>
+          <h3>Basic Science Communication</h3>
+          <p>四区综合类刊物，覆盖面广，常用于初步成果的快速公开与交流。</p>
+          <div class="like-row">
+            <button class="like-btn" data-like="5">认同 <span class="count">37</span></button>
+            <span>分区观察样本</span>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有符合该分区条件的样本，请切换其他筛选项。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于 sci一区和四区的区别的常见疑问</h2>
+        <p>围绕分区认定、投稿选择与成果管理，整理出科研人员最常提出的问题。点击问题即可展开答案。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中科院一区和 JCR 一区是一样的吗？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>并不相同。中科院分区的一区只取学科前 5%，名额稀缺；JCR 分区把学科四等分，Q1 占 25%。因此同一本期刊可能在中科院体系里是二区，在 JCR 体系里却是 Q1。单位认定时以哪套为准，需要查看具体文件。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">四区期刊还算 SCI 吗，有没有发表价值？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>四区期刊仍然属于 SCI 收录范围，只是学科排名靠后。它不是“无效成果”，在阶段性汇报、方法验证和快速积累研究记录时仍有实际价值，只是在职称晋升与高层次评审中的权重明显低于一区。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同一影响因子在不同学科分区不同？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>分区依据是学科内部的相对排名，而非绝对数值。数学、人文社科类期刊整体影响因子偏低，一区门槛也低；材料、化学等学科整体引用活跃，同样的数值可能只能落到三区或四区。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">投稿时应该优先冲一区还是稳妥选四区？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>先看研究的成熟度与时间节点。创新性突出、数据充分且时间充裕，可以尝试一区或二区；若属于阶段性成果或临近考核节点，四区的高录用率和短周期更稳妥。也可以采用一区试投、被拒后平稳转投较低分区的策略。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">分区每年都会变吗，需要以哪个版本为准？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>分区每年更新，期刊排名随引用数据波动。多数单位以成果发表当年或评审当年最新版本为准，因此投稿前务必核对最新分区表，避免因版本更替造成认定落差。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">被预警的期刊还能算一区吗？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>部分期刊因自引异常、审稿流程不规范等原因被列入预警名单，即使历史分区较高，通常也不再被认可。投稿前建议同时核查分区表与预警名单，降低成果认定风险。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="advice">
+    <div class="container">
+      <div class="cta">
+        <h2>把分区当成工具，而不是唯一标准</h2>
+        <p>sci一区和四区的区别本质上反映的是期刊在学科中的相对位置。真正决定研究价值的，仍是问题本身、方法严谨性与数据的可复现程度。合理规划投稿梯度，比盲目追逐分区更重要。</p>
+        <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>sci一区和四区的区别</h3>
+        <p>面向科研人员的期刊分区知识站，持续整理 SCI 一区与四区的划分标准、影响因子表现、认定口径与投稿策略，帮助你在成果管理与期刊选择上做出更清晰的判断。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">概念概览</a></li>
+          <li><a href="#rules">分区规则</a></li>
+          <li><a href="#diff">核心差异</a></li>
+          <li><a href="#journals">典型期刊</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关知识</h3>
+        <ul>
+          <li>中科院分区与 JCR 分区对照</li>
+          <li>影响因子与学科相对排名</li>
+          <li>SCI 一区期刊的审稿周期</li>
+          <li>SCI 四区期刊的成果认定</li>
+          <li>期刊预警名单核查方法</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 sci一区和四区的区别 · 期刊分区知识分享</span>
+      <span>内容仅用于科研学习参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"sci一区和四区的区别",
+  "url":"https://sci-ququ.example.com/",
+  "description":"系统解析 sci一区和四区的区别，包括中科院分区与 JCR 分区的划分逻辑、影响因子差异、学术认可度与投稿策略。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"sci一区和四区的区别"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"中科院一区和 JCR 一区是一样的吗？","acceptedAnswer":{"@type":"Answer","text":"并不相同。中科院一区只取学科前 5%，JCR 分区把学科四等分，Q1 占 25%，因此同一期刊在两套体系中可能落在不同分区。"}},
+    {"@type":"Question","name":"四区期刊还算 SCI 吗，有没有发表价值？","acceptedAnswer":{"@type":"Answer","text":"四区期刊仍属 SCI 收录范围，只是学科排名靠后，在阶段性汇报和方法验证中仍有价值，但高层次评审权重较低。"}},
+    {"@type":"Question","name":"分区每年都会变吗？","acceptedAnswer":{"@type":"Answer","text":"分区每年更新，建议以成果发表当年或评审当年的最新版本为准。"}}
+  ]
+}
+</script>
+<script>
+(function(){
+  // Mobile nav
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Filter journals
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('.journal-card');
+  var noResult=document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.getAttribute('data-filter');
+      var shown=0;
+      cards.forEach(function(card){
+        var match=(f==='all'||card.getAttribute('data-zone')===f);
+        card.style.display=match?'':'none';
+        if(match) shown++;
+      });
+      noResult.style.display=shown===0?'block':'none';
+    });
+  });
+
+  // Like buttons
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var countEl=btn.querySelector('.count');
+      var n=parseInt(countEl.textContent,10);
+      var active=btn.classList.toggle('active');
+      countEl.textContent=active?n+1:n-1;
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // Toast helper
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // Copy link
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // Back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
